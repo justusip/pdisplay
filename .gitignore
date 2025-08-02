@@ -1,0 +1,54 @@
+# Arduino-specific
+*.ino.cpp
+*.hex
+*.elf
+*.bin
+*.eep
+*.d
+*.o
+
+# Build and temporary folders (depends on IDE)
+build/
+*.log
+
+# Arduino CLI cache
+.arduinoide/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# VS Code (if used)
+.vscode/
+
+.idea
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+.env.bak/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Pytest cache
+.pytest_cache/
+
+# MyPy cache
+.mypy_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# Build artifacts
+dist/
+*.egg-info/
+
